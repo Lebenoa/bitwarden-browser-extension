@@ -6,58 +6,6 @@
     "analytics": false
   },
   "projects": {
-    "bit-web": {
-      "projectType": "application",
-      "schematics": {
-        "@schematics/angular:application": {
-          "strict": true
-        }
-      },
-      "root": "bitwarden_license/bit-web",
-      "sourceRoot": "bitwarden_license/bit-web/src",
-      "prefix": "app",
-      "architect": {
-        "build": {
-          "builder": "@angular-devkit/build-angular:browser",
-          "options": {
-            "outputPath": "dist/web",
-            "index": "apps/web/src/index.html",
-            "main": "bitwarden_license/bit-web/src/app/main.ts",
-            "polyfills": "apps/web/src/polyfills.ts",
-            "tsConfig": "bitwarden_license/bit-web/tsconfig.json",
-            "assets": ["apps/web/src/favicon.ico"],
-            "styles": [],
-            "scripts": []
-          }
-        }
-      }
-    },
-    "web": {
-      "projectType": "application",
-      "schematics": {
-        "@schematics/angular:application": {
-          "strict": true
-        }
-      },
-      "root": "apps/web",
-      "sourceRoot": "apps/web/src",
-      "prefix": "app",
-      "architect": {
-        "build": {
-          "builder": "@angular-devkit/build-angular:browser",
-          "options": {
-            "outputPath": "dist/web",
-            "index": "apps/web/src/index.html",
-            "main": "apps/web/src/main.ts",
-            "polyfills": "apps/web/src/polyfills.ts",
-            "tsConfig": "apps/web/tsconfig.json",
-            "assets": ["apps/web/src/favicon.ico"],
-            "styles": [],
-            "scripts": []
-          }
-        }
-      }
-    },
     "browser": {
       "projectType": "application",
       "schematics": {
@@ -84,31 +32,6 @@
         }
       }
     },
-    "desktop": {
-      "projectType": "application",
-      "schematics": {
-        "@schematics/angular:application": {
-          "strict": true
-        }
-      },
-      "root": "apps/desktop",
-      "sourceRoot": "apps/desktop/src",
-      "prefix": "app",
-      "architect": {
-        "build": {
-          "builder": "@angular-devkit/build-angular:browser",
-          "options": {
-            "outputPath": "dist/desktop",
-            "index": "apps/desktop/src/index.html",
-            "main": "apps/desktop/src/app/main.ts",
-            "tsConfig": "apps/desktop/tsconfig.json",
-            "assets": [],
-            "styles": [],
-            "scripts": []
-          }
-        }
-      }
-    },
     "components": {
       "projectType": "application",
       "schematics": {
@@ -128,10 +51,18 @@
             "main": "libs/components/src/main.ts",
             "polyfills": "libs/components/src/polyfills.ts",
             "tsConfig": "libs/components/tsconfig.app.json",
-            "assets": ["libs/components/src/favicon.ico", "libs/components/src/assets"],
-            "styles": ["libs/components/src/styles.scss", "libs/components/src/styles.css"],
+            "assets": [
+              "libs/components/src/favicon.ico",
+              "libs/components/src/assets"
+            ],
+            "styles": [
+              "libs/components/src/styles.scss",
+              "libs/components/src/styles.css"
+            ],
             "stylePreprocessorOptions": {
-              "includePaths": ["libs/components/src/styles"]
+              "includePaths": [
+                "libs/components/src/styles"
+              ]
             },
             "scripts": []
           },
